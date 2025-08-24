@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Styling and JavaScript Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Advanced Styling & JavaScript</h1>
+
+  <!-- Responsive Layout Boxes -->
+  <div class="container">
+    <div class="box">📱 This adjusts on mobile</div>
+    <div class="box">💻 This adjusts on desktop</div>
+    <div class="box">📊 Responsive Design with Media Queries</div>
+  </div>
+
+  <!-- Interactive Quiz -->
+  <div class="quiz">
+    <h2>Quick Quiz</h2>
+    <p>What does JS stand for?</p>
+    <button onclick="checkAnswer('a')">Java Syntax</button>
+    <button onclick="checkAnswer('b')">JavaScript</button>
+    <button onclick="checkAnswer('c')">Just Style</button>
+    <p id="quizResult"></p>
+  </div>
+
+  <!-- API Data -->
+  <div>
+    <h2>Random Joke from API</h2>
+    <button onclick="getJoke()">Get Joke</button>
+    <p id="apiData">Click the button to load a joke...</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
